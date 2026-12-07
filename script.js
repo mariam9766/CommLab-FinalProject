@@ -9,6 +9,21 @@ personalPhoto.addEventListener("click", function () {
     personalPhoto.classList.toggle("tilted");
 });
 
+// ==============================
+// COMMUNICATIONS LAB
+// ==============================
+
+const labCards = document.querySelectorAll(".lab-card");
+
+labCards.forEach(function (card) {
+
+    card.addEventListener("click", function () {
+
+        card.classList.toggle("show-description");
+
+    });
+
+});
 
 // ==============================
 // PROJECT CAROUSEL
@@ -44,6 +59,32 @@ function showProject(index) {
 
 }
 
+// ==============================
+// CLICK SIDE PROJECTS TO SELECT
+// ==============================
+
+projectCarousel.addEventListener("click", function (event) {
+
+    const clickedCard = event.target.closest(".project-card");
+
+    if (!clickedCard) {
+        return;
+    }
+
+    if (
+        clickedCard.classList.contains("left") ||
+        clickedCard.classList.contains("right")
+    ) {
+
+        event.preventDefault();
+
+        currentProject = Array.from(projectCards).indexOf(clickedCard);
+
+        showProject(currentProject);
+
+    }
+
+});
 
 // ==============================
 // SWIPE NAVIGATION
