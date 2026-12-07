@@ -79,7 +79,7 @@ header {
 }
 
 nav {
-    background-color: #a7b8b3; 
+    background-color: #a7b8b3;
 }
 
 .nav-links {
@@ -608,9 +608,17 @@ RESPONSIVE DESIGN
     }
 
     .nav-links {
-        gap: 15px;
-        flex-wrap: wrap;
+        display: flex;
+        flex-wrap: nowrap;
         justify-content: center;
+        align-items: center;
+        gap: clamp(8px, 2.5vw, 15px);
+        width: 100%;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+        font-size: clamp(10px, 2.8vw, 14px);
     }
 
     .about-content {
@@ -650,6 +658,10 @@ RESPONSIVE DESIGN
 
     .image-placeholder {
         height: 250px;
+    }
+
+    .lab-card.show-description .lab-overlay {
+        opacity: 1;
     }
 
     /* Mobile postcard */
@@ -733,6 +745,39 @@ RESPONSIVE DESIGN
     .contact-section .section-title {
         font-size: clamp(48px, 12vw, 80px);
         transform: translateY(0px);
+    }
+
+    /* Mobile contact adjustments */
+
+    .postcard-details {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .postcard-details::before {
+        display: none;
+    }
+
+    .stamp-image {
+        transform: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .postcard-details .contact-link {
+        transform: none;
+        width: fit-content;
+        max-width: 100%;
+    }
+
+    .contact-icon {
+        transform: none;
+        flex: 0 0 26px;
+    }
+
+    .postcard:hover .stamp-image {
+        transform: none;
     }
 
 }
