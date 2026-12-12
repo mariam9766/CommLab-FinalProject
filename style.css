@@ -752,11 +752,11 @@ CONTACT
 
 .contact-section {
     background-color: #E9E1D2;
-    padding-top: 55px;
-    padding-bottom: 65px;
+    padding-top: 35px;
+    padding-bottom: 35px;
 }
 
-/* Contact title - matches previous section titles */
+/* Contact title */
 
 .contact-section .section-title {
     font-family: var(--heading-font);
@@ -764,7 +764,7 @@ CONTACT
     letter-spacing: 1px;
     text-align: center;
     width: 100%;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
     transform: translateY(0px);
 }
 
@@ -774,9 +774,9 @@ CONTACT
     position: relative;
     width: 100%;
     max-width: 850px;
-    min-height: 360px;
-    margin: 20px auto 0;
-    padding: 45px;
+    min-height: 330px;
+    margin: 10px auto 0;
+    padding: 40px;
 
     background-image: url("assets/Postcard.png");
     background-size: 100% 100%;
