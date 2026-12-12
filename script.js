@@ -198,7 +198,7 @@ showProject(currentProject);
 // ==============================
 
 const revealSections = document.querySelectorAll(
-    "#lab, #projects, #contact"
+     "#about, #lab, #projects, #contact"
 );
 
 revealSections.forEach(function (section) {
@@ -220,7 +220,7 @@ const revealObserver = new IntersectionObserver(
 
     },
     {
-        threshold: 0.15
+        threshold: 0
     }
 );
 
