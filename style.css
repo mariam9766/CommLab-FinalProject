@@ -483,9 +483,6 @@ COMMUNICATIONS LAB
     border-top: 1px dashed var(--sand);
 }
 
-
-
-
 /* ==============================
 PROJECTS
 ================================= */
@@ -658,7 +655,6 @@ PROJECTS
 }
 
 
-
 /* Side cards: information area */
 
 .project-card.left .project-info,
@@ -746,29 +742,43 @@ PROJECTS
     border-top: 1px dashed var(--sand);
 }
 
+
 /* ==============================
-CONTACT
+CONTACT / THE CLOSING NOTE
 ================================= */
 
 .contact-section {
     background-color: #E9E1D2;
-    padding-top: 35px;
-    padding-bottom: 35px;
+    padding: 35px 8% 20px;
 }
 
-/* Contact title */
+/* Section heading */
 
-.contact-section .section-title {
-    font-family: var(--heading-font);
-    font-size: clamp(60px, 9vw, 110px);
-    letter-spacing: 1px;
-    text-align: center;
-    width: 100%;
-    margin-bottom: 15px;
-    transform: translateY(0px);
+.contact-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    border-bottom: 1px solid var(--sand);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
 }
 
-/* Postcard background image */
+.contact-heading h2 {
+    font-family: var(--subheading-font);
+    font-size: 48px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.contact-heading .editorial-label {
+    margin-bottom: 5px;
+}
+
+.contact-heading .editorial-number {
+    margin-bottom: 5px;
+}
+
+/* Postcard background */
 
 .postcard {
     position: relative;
@@ -786,6 +796,12 @@ CONTACT
     display: flex;
     justify-content: space-between;
     gap: 40px;
+
+    transition: transform 0.4s ease;
+}
+
+.postcard:hover {
+    transform: scale(1.02);
 }
 
 /* Postcard message */
@@ -798,6 +814,7 @@ CONTACT
 .postcard-details h3 {
     font-family: var(--subheading-font);
     font-size: 27px;
+    font-weight: 400;
 }
 
 .postcard-message p {
@@ -844,6 +861,10 @@ CONTACT
     transition: transform 0.4s ease;
 }
 
+.postcard:hover .stamp-image {
+    transform: translateX(80px) rotate(-3deg) scale(1.08);
+}
+
 /* Contact links */
 
 .postcard-details .contact-link {
@@ -870,18 +891,21 @@ CONTACT
     transform: translateX(-5px);
 }
 
-.postcard {
-    transition: transform 0.4s ease;
+/* Closing detail */
+
+.contact-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
 }
 
-.postcard:hover {
-    transform: scale(1.04);
+.contact-footer div {
+    flex: 1;
+    border-top: 1px dashed var(--sand);
 }
-
-.postcard:hover .stamp-image {
-    transform: translateX(80px) rotate(-3deg) scale(1.08);
-}
-
 
 /* ==============================
 FOOTER
