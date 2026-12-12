@@ -119,8 +119,9 @@ ABOUT / EDITOR'S NOTE
 ================================= */
 
 .about-section {
-    padding-top: 12px;
-    padding-bottom: 20px;
+    min-height: calc(100vh - 65px);
+    padding-top: 8px;
+    padding-bottom: 12px;
 }
 
 /* Edition details */
