@@ -386,6 +386,7 @@ PROJECTS
     margin: 0;
     padding: 22px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     background-color: rgba(57, 54, 51, 0.55);
@@ -469,6 +470,27 @@ PROJECTS
 
 .project-card a {
     color: var(--nature);
+}
+
+/* Indication to Click to view project */
+
+.project-hint {
+    font-family: var(--detail-font);
+    font-size: 25px;
+    color: var(--nature);
+    margin: 5px 0 0;
+    text-align: center;
+}
+
+.project-image p::after {
+    content: "Click to Explore ↗";
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-family: var(--detail-font);
+    font-size: 23px;
+    margin-top: 12px;
+    color: var(--sand);
 }
 
 
