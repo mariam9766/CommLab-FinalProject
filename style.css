@@ -1146,11 +1146,20 @@ RESPONSIVE DESIGN
     }
 
 
-    /* Mobile Contact title */
+    /* Mobile Contact heading */
 
-    .contact-section .section-title {
-        font-size: clamp(48px, 12vw, 80px);
-        transform: translateY(0px);
+    .contact-heading {
+        align-items: end;
+        gap: 10px;
+    }
+
+    .contact-heading h2 {
+        font-size: 35px;
+    }
+
+    .contact-heading .editorial-number {
+        font-size: 9px;
+        white-space: nowrap;
     }
 
     /* Mobile contact adjustments */
