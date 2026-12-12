@@ -635,6 +635,7 @@ PROJECTS
     transform: scale(1.04);
 }
 
+
 /* Side projects */
 
 .project-card.left {
@@ -654,6 +655,53 @@ PROJECTS
 .project-card.left:hover,
 .project-card.right:hover {
     opacity: 0.85;
+}
+
+/* Side cards: hide extra information */
+
+.project-card.left .project-category,
+.project-card.right .project-category,
+.project-card.left .project-info p,
+.project-card.right .project-info p,
+.project-card.left .project-explore,
+.project-card.right .project-explore {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+}
+
+/* Side cards: center title vertically */
+
+.project-card.left .project-info,
+.project-card.right .project-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.project-card.left .project-info h3,
+.project-card.right .project-info h3 {
+    margin: 0;
+    transform: translateY(0);
+    transition: transform 0.7s ease;
+}
+
+/* Selected card: reveal information */
+
+.project-card.active .project-category,
+.project-card.active .project-info p,
+.project-card.active .project-explore {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease 0.2s, visibility 0s linear 0s;
+}
+
+/* Selected card: move title upward */
+
+.project-card.active .project-info h3 {
+    transform: translateY(-10px);
+    transition: transform 0.7s ease;
 }
 
 /* Hidden projects */
@@ -904,6 +952,8 @@ RESPONSIVE DESIGN
         align-items: flex-start;
     }
 
+
+
     /* Mobile Communications Lab */
 
     .lab-heading {
@@ -1052,6 +1102,7 @@ RESPONSIVE DESIGN
         gap: 8px;
         margin-top: 5px;
     }
+
 
     /* Mobile Contact title */
 
