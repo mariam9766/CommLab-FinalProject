@@ -8,6 +8,18 @@ personalPhoto.addEventListener("click", function () {
     personalPhoto.classList.toggle("tilted");
 });
 
+// Start at the top when the website is refreshed
+
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+if (!window.location.hash) {
+    window.addEventListener("load", function () {
+        window.scrollTo(0, 0);
+    });
+}
+
 // ==============================
 // COMMUNICATIONS LAB
 // ==============================
