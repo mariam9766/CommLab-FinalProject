@@ -25,23 +25,29 @@ labCards.forEach(function (card) {
 
 });
 
+
 // ==============================
 // PROJECT CAROUSEL
 // ==============================
 
 const projectCards = document.querySelectorAll(".project-card");
 const projectCarousel = document.querySelector(".project-carousel");
+const projectGallery = document.querySelector(".project-gallery");
 
 let currentProject = 0;
+let carouselTimeout;
 
 
 // Display the selected project
 
 function showProject(index) {
 
+    // Disable hover effects while the cards are moving
+    projectGallery.classList.add("moving");
+
     projectCards.forEach(function (card, i) {
 
-        card.classList.remove("active", "left", "right", "hidden");
+        card.classList.remove("active", "left", "right", "hidden", "show-description");
 
         let position = (i - index + projectCards.length) % projectCards.length;
 
@@ -57,34 +63,63 @@ function showProject(index) {
 
     });
 
+    // Re-enable hover effects after the animation finishes
+    clearTimeout(carouselTimeout);
+
+    carouselTimeout = setTimeout(function () {
+        projectGallery.classList.remove("moving");
+    }, 750);
+
 }
 
+
 // ==============================
-// CLICK SIDE PROJECTS TO SELECT
+// PROJECT CARD CLICK INTERACTIONS
 // ==============================
 
-projectCarousel.addEventListener("click", function (event) {
+const mobileProjectView = window.matchMedia("(max-width: 768px) and (hover: none)");
 
-    const clickedCard = event.target.closest(".project-card");
+projectCards.forEach(function (card) {
 
-    if (!clickedCard) {
-        return;
-    }
+    card.addEventListener("click", function (event) {
 
-    if (
-        clickedCard.classList.contains("left") ||
-        clickedCard.classList.contains("right")
-    ) {
+        const clickedIndex = Array.from(projectCards).indexOf(card);
 
-        event.preventDefault();
+        // DESKTOP: Side cards move to the center first
+        if (!mobileProjectView.matches) {
 
-        currentProject = Array.from(projectCards).indexOf(clickedCard);
+            if (card.classList.contains("left") || card.classList.contains("right")) {
+                event.preventDefault();
+                currentProject = clickedIndex;
+                showProject(currentProject);
+            }
 
-        showProject(currentProject);
+            return;
+        }
 
-    }
+        // MOBILE: First tap reveals the description
+        if (!card.classList.contains("show-description")) {
+
+            event.preventDefault();
+
+            if (!card.classList.contains("active")) {
+                currentProject = clickedIndex;
+                showProject(currentProject);
+            } else {
+                projectCards.forEach(function (otherCard) {
+                    otherCard.classList.remove("show-description");
+                });
+            }
+
+            card.classList.add("show-description");
+        }
+
+        // Second tap opens the project normally
+
+    });
 
 });
+
 
 // ==============================
 // SWIPE NAVIGATION
