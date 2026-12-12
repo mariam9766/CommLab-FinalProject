@@ -308,8 +308,6 @@ ABOUT / EDITOR'S NOTE
 }
 
 
-
-
 /* ==============================
 COMMUNICATIONS LAB
 ================================= */
@@ -353,7 +351,7 @@ COMMUNICATIONS LAB
     justify-content: space-between;
     align-items: start;
     gap: 50px;
-   margin-bottom: 25px;
+    margin-bottom: 25px;
 }
 
 .lab-intro-label {
@@ -487,45 +485,58 @@ COMMUNICATIONS LAB
 
 
 
+
 /* ==============================
 PROJECTS
 ================================= */
 
 .projects-section {
+    padding: 35px 5% 20px;
     text-align: center;
-    padding-left: 3%;
-    padding-right: 3%;
-    padding-top: 55px;
-    padding-bottom: 65px;
+    background-color: var(--paper);
 }
 
-/* Heading - matches Communications Lab */
+/* Section heading */
 
-.projects-section .section-title {
-    font-family: var(--heading-font);
-    font-size: clamp(60px, 9vw, 110px);
-    letter-spacing: 1px;
-    text-align: center;
-    width: 100%;
-    margin-bottom: 25px;
-    transform: translateY(-10px);
+.projects-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    border-bottom: 1px solid var(--sand);
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+    text-align: left;
 }
 
-/* Introduction - matches Communications Lab */
+.projects-heading h2 {
+    font-family: var(--subheading-font);
+    font-size: 48px;
+    font-weight: 400;
+    margin: 0;
+}
 
-.projects-section .section-intro {
+.projects-heading .editorial-label {
+    margin-bottom: 5px;
+}
+
+.projects-heading .editorial-number {
+    margin-bottom: 5px;
+}
+
+/* Introduction */
+
+.projects-intro {
     text-align: center;
-    line-height: 1.8;
+    line-height: 1.7;
     max-width: 750px;
-    margin: 0 auto 20px;
-    transform: translateY(-10px);
+    margin: 0 auto 10px;
 }
 
 /* Carousel container */
 
 .project-carousel {
     width: 100%;
-    margin-top: 15px;
+    margin-top: 5px;
     touch-action: pan-y;
 }
 
@@ -534,9 +545,8 @@ PROJECTS
 .project-gallery {
     position: relative;
     width: 100%;
-    height: 500px;
+    height: 420px;
     overflow: hidden;
-    transform: translateY(-10px);
 }
 
 /* Individual project cards */
@@ -545,29 +555,28 @@ PROJECTS
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 24%;
+    width: 25%;
+    height: 320px;
     box-sizing: border-box;
     background-color: #E9E1D2;
     padding: 15px;
     opacity: 0;
     transform: translate(-50%, -50%) scale(0.7);
     transition: all 0.7s ease-in-out;
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 25px;
     text-decoration: none;
     color: var(--ink);
 }
 
-/* Project images */
+/* Project image */
 
 .project-image {
-    position: relative;
-    height: 220px;
+    flex: 0 0 48%;
+    height: 100%;
     background-color: var(--sand);
     overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    transition: height 0.5s ease;
 }
 
 .project-image img {
@@ -575,75 +584,76 @@ PROJECTS
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: filter 0.4s ease;
+    transition: transform 0.4s ease;
 }
 
-.project-image p {
-    position: absolute;
-    inset: 0;
-    margin: 0;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(57, 54, 51, 0.55);
-    color: var(--paper);
+/* Project information */
+
+.project-info {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.project-category {
+    font-family: var(--heading-font);
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: var(--nature);
+}
+
+.project-info h3 {
+    font-family: var(--subheading-font);
+    font-size: 32px;
+    font-weight: 400;
+    margin: 8px 0 12px;
+}
+
+.project-info p {
     font-size: 13px;
-    line-height: 1.5;
-    text-align: center;
-    opacity: 0;
-    transition: opacity 0.4s ease;
-    pointer-events: none;
+    line-height: 1.65;
+    margin-bottom: 12px;
 }
 
-.project-card.active:hover .project-image img {
-    filter: brightness(0.4);
-}
-
-.project-card.active:hover .project-image p {
-    opacity: 1;
+.project-explore {
+    font-family: var(--detail-font);
+    font-size: 22px;
+    color: var(--nature);
 }
 
 /* Selected project */
 
 .project-card.active {
-    width: 52%;
+    width: 65%;
+    height: 320px;
     opacity: 1;
     transform: translate(-50%, -50%) scale(1);
     z-index: 3;
 }
 
-.project-card.active .project-image {
-    height: 280px;
+.project-card.active:hover .project-image img {
+    transform: scale(1.04);
 }
 
 /* Side projects */
 
 .project-card.left {
-    opacity: 0.65;
-    transform: translate(calc(-50% - 32vw), -50%) scale(0.85);
+    opacity: 0.55;
+    transform: translate(calc(-50% - 35vw), -50%) scale(0.8);
     z-index: 2;
     cursor: pointer;
 }
 
 .project-card.right {
-    opacity: 0.65;
-    transform: translate(calc(-50% + 32vw), -50%) scale(0.85);
+    opacity: 0.55;
+    transform: translate(calc(-50% + 35vw), -50%) scale(0.8);
     z-index: 2;
     cursor: pointer;
 }
 
 .project-card.left:hover,
 .project-card.right:hover {
-    opacity: 0.9;
-}
-
-.project-card.left,
-.project-card.right {
-    cursor: pointer;
-    pointer-events: auto;
-    z-index: 2;
+    opacity: 0.85;
 }
 
 /* Hidden projects */
@@ -654,43 +664,21 @@ PROJECTS
     z-index: 1;
 }
 
-/* Project text */
+/* Closing detail */
 
-.project-card h3 {
-    font-family: var(--subheading-font);
-    font-size: 25px;
-    margin-top: 20px;
+.projects-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 5px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
 }
 
-.project-card p {
-    line-height: 1.6;
+.projects-footer div {
+    flex: 1;
+    border-top: 1px dashed var(--sand);
 }
-
-.project-card a {
-    color: var(--nature);
-}
-
-/* Indication to Click to view project */
-
-.project-hint {
-    font-family: var(--detail-font);
-    font-size: 25px;
-    color: var(--nature);
-    margin: 5px 0 0;
-    text-align: center;
-}
-
-.project-image p::after {
-    content: "Click to Explore ↗";
-    display: block;
-    width: 100%;
-    text-align: center;
-    font-family: var(--detail-font);
-    font-size: 23px;
-    margin-top: 12px;
-    color: var(--sand);
-}
-
 
 /* ==============================
 CONTACT
@@ -917,7 +905,7 @@ RESPONSIVE DESIGN
     }
 
 
-    
+
     /* Mobile Communications Lab */
 
     .lab-heading {
@@ -990,26 +978,29 @@ RESPONSIVE DESIGN
         flex-direction: column;
     }
 
-
     /* Mobile project gallery */
 
     .projects-section {
-        padding-left: 3%;
-        padding-right: 3%;
+        padding: 35px 3% 25px;
     }
 
-    .projects-section .section-title {
-        font-size: clamp(48px, 12vw, 80px);
-        transform: translateY(-5px);
+    .projects-heading {
+        align-items: end;
+        gap: 10px;
     }
 
-    .projects-section .section-intro {
-        margin-bottom: 25px;
-        transform: translateY(-5px);
+    .projects-heading h2 {
+        font-size: 35px;
     }
 
-    .project-carousel {
-        margin-top: 10px;
+    .projects-heading .editorial-number {
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .projects-intro {
+        font-size: 13px;
+        margin-bottom: 15px;
     }
 
     .project-gallery {
@@ -1018,45 +1009,52 @@ RESPONSIVE DESIGN
 
     .project-card {
         padding: 8px;
+        height: 220px;
+        gap: 8px;
     }
 
     .project-card.active {
-        width: 60%;
+        width: 78%;
+        height: 220px;
     }
 
     .project-card.left {
-        transform: translate(calc(-50% - 30vw), -50%) scale(0.7);
+        transform: translate(calc(-50% - 38vw), -50%) scale(0.7);
     }
 
     .project-card.right {
-        transform: translate(calc(-50% + 30vw), -50%) scale(0.7);
+        transform: translate(calc(-50% + 38vw), -50%) scale(0.7);
     }
 
     .project-image {
-        height: 150px;
+        flex-basis: 42%;
     }
 
-    .project-card.active .project-image {
-        height: 210px;
-    }
-
-    .project-card h3 {
+    .project-info h3 {
         font-size: 19px;
+        margin: 5px 0;
     }
 
-    .project-image p {
-        padding: 12px;
-        font-size: 10px;
+    .project-category {
+        font-size: 11px;
+    }
+
+    .project-info p {
+        font-size: 9px;
         line-height: 1.4;
+        margin-bottom: 5px;
     }
 
-    .project-card.show-description .project-image img {
-        filter: brightness(0.4);
+    .project-explore {
+        font-size: 16px;
     }
 
-    .project-card.show-description .project-image p {
-        opacity: 1;
+    .projects-footer {
+        font-size: 8px;
+        gap: 8px;
+        margin-top: 5px;
     }
+
 
     /* Mobile Contact title */
 
