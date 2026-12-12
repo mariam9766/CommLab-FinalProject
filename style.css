@@ -670,14 +670,16 @@ PROJECTS
     transition: opacity 0.5s ease, visibility 0s linear 0.5s;
 }
 
-/* Side cards: center title vertically */
+/* Side cards: vertically center the title */
 
 .project-card.left .project-info,
 .project-card.right .project-info {
+    align-self: stretch;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: 100%;
+    height: auto;
+    min-height: 100%;
 }
 
 .project-card.left .project-info h3,
@@ -685,6 +687,16 @@ PROJECTS
     margin: 0;
     transform: translateY(0);
     transition: transform 0.7s ease;
+}
+
+/* Selected card: move title upward */
+
+.project-card.active .project-info {
+    display: block;
+}
+
+.project-card.active .project-info h3 {
+    transform: translateY(-10px);
 }
 
 /* Selected card: reveal information */
