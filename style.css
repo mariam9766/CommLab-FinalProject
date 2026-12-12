@@ -859,3 +859,12 @@ body.nav-navigation .scroll-reveal {
         transition: none;
     }
 }
+
+/* Disable project hover effects while the carousel is moving */
+.project-gallery.moving .project-card:hover .project-image img {
+    filter: none;
+}
+
+.project-gallery.moving .project-card:hover .project-image p {
+    opacity: 0;
+}
