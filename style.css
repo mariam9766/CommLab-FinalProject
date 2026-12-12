@@ -362,6 +362,7 @@ PROJECTS
 /* Project images */
 
 .project-image {
+    position: relative;
     height: 220px;
     background-color: var(--sand);
     overflow: hidden;
@@ -376,6 +377,33 @@ PROJECTS
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: filter 0.4s ease;
+}
+
+.project-image p {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(57, 54, 51, 0.55);
+    color: var(--paper);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.project-card.active:hover .project-image img {
+    filter: brightness(0.4);
+}
+
+.project-card.active:hover .project-image p {
+    opacity: 1;
 }
 
 /* Selected project */
@@ -738,6 +766,20 @@ RESPONSIVE DESIGN
 
     .project-card h3 {
         font-size: 19px;
+    }
+
+    .project-image p {
+        padding: 12px;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .project-card.show-description .project-image img {
+        filter: brightness(0.4);
+    }
+
+    .project-card.show-description .project-image p {
+        opacity: 1;
     }
 
     /* Mobile Contact title */
