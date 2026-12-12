@@ -657,7 +657,18 @@ PROJECTS
     opacity: 0.85;
 }
 
-/* Side cards: hide extra information */
+
+
+/* Side cards: information area */
+
+.project-card.left .project-info,
+.project-card.right .project-info,
+.project-card.active .project-info {
+    position: relative;
+    height: 290px;
+}
+
+/* Hide extra information on side cards */
 
 .project-card.left .project-category,
 .project-card.right .project-category,
@@ -665,38 +676,21 @@ PROJECTS
 .project-card.right .project-info p,
 .project-card.left .project-explore,
 .project-card.right .project-explore {
+    position: absolute;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.5s ease, visibility 0s linear 0.5s;
 }
 
-/* Side cards: vertically center the title */
-
-.project-card.left .project-info,
-.project-card.right .project-info {
-    align-self: stretch;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    height: auto;
-    min-height: 100%;
-}
+/* Title: centered on side cards */
 
 .project-card.left .project-info h3,
 .project-card.right .project-info h3 {
+    position: absolute;
+    top: 50%;
+    left: 0;
     margin: 0;
-    transform: translateY(0);
-    transition: transform 0.7s ease;
-}
-
-/* Selected card: move title upward */
-
-.project-card.active .project-info {
-    display: block;
-}
-
-.project-card.active .project-info h3 {
-    transform: translateY(-10px);
+    transform: translateY(-50%);
+    transition: top 0.7s ease, transform 0.7s ease;
 }
 
 /* Selected card: reveal information */
@@ -704,17 +698,29 @@ PROJECTS
 .project-card.active .project-category,
 .project-card.active .project-info p,
 .project-card.active .project-explore {
+    position: static;
     opacity: 1;
     visibility: visible;
-    transition: opacity 0.5s ease 0.2s, visibility 0s linear 0s;
+    transition: opacity 0.5s ease 0.2s;
 }
 
-/* Selected card: move title upward */
+/* Selected card: move title smoothly upward */
 
 .project-card.active .project-info h3 {
-    transform: translateY(-10px);
-    transition: transform 0.7s ease;
+    position: absolute;
+    top: 25px;
+    left: 0;
+    margin: 0;
+    transform: translateY(0);
+    transition: top 0.7s ease, transform 0.7s ease;
 }
+
+/* Position description underneath the title */
+
+.project-card.active .project-info p {
+    margin-top: 55px;
+}
+
 
 /* Hidden projects */
 
