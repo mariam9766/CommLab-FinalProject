@@ -1121,7 +1121,7 @@ RESPONSIVE DESIGN
     }
 
     .project-gallery {
-        height: 300px;
+        height: 340px;
     }
 
     .project-card {
@@ -1155,38 +1155,69 @@ RESPONSIVE DESIGN
         overflow-wrap: break-word;
     }
 
-    /* Fit all information inside the selected mobile card */
+    /* Selected project card on mobile */
+
+    .project-card.active {
+        height: 260px;
+        align-items: stretch;
+    }
+
+    .project-card.active .project-image {
+        height: 100%;
+        align-self: stretch;
+    }
 
     .project-card.active .project-info {
+        position: static;
         height: 100%;
+        min-width: 0;
+        overflow: hidden;
+
         display: flex;
         flex-direction: column;
         justify-content: center;
-        min-width: 0;
-        overflow: hidden;
+        align-self: stretch;
+
+        padding: 20px 0 10px;
     }
 
+    /* Category label */
     .project-card.active .project-category {
+        position: static;
+        display: block;
         font-size: 9px;
-        margin-bottom: 4px;
+        line-height: 1.2;
+        margin: 0 0 7px;
+        opacity: 1;
+        visibility: visible;
     }
 
+    /* Project title */
     .project-card.active .project-info h3 {
         position: static;
         font-size: 17px;
-        line-height: 1.15;
-        margin: 0 0 8px;
+        line-height: 1.2;
+        margin: 0 0 10px;
         transform: none;
     }
 
+    /* Project description */
     .project-card.active .project-info p {
+        position: static;
         font-size: 9px;
         line-height: 1.35;
-        margin: 0 0 7px;
+        margin: 0 0 8px;
+        opacity: 1;
+        visibility: visible;
     }
 
+    /* Explore link */
     .project-card.active .project-explore {
+        position: static;
+        display: block;
         font-size: 14px;
+        opacity: 1;
+        visibility: visible;
     }
 
     .project-category {
@@ -1285,6 +1316,13 @@ body.nav-navigation .scroll-reveal {
     opacity: 1;
     transform: translateY(0);
     transition: none;
+}
+
+.project-explore::after {
+    content: " ↗︎";
+    font-family: Arial, sans-serif;
+    font-size: 0.9em;
+    font-variant-emoji: text;
 }
 
 /* Respect reduced-motion preferences */
