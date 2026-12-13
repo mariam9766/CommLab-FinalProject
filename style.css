@@ -173,13 +173,6 @@ ABOUT / EDITOR'S NOTE
     letter-spacing: 1px;
 }
 
-.handwritten {
-    font-family: var(--detail-font);
-    font-size: 25px;
-    letter-spacing: 0;
-    color: var(--nature);
-}
-
 /* Editorial heading */
 
 .editorial-heading {
@@ -240,14 +233,6 @@ ABOUT / EDITOR'S NOTE
     min-width: 0;
 }
 
-.abu-dhabi-photo-group {
-    position: relative;
-    top: -86px;
-    flex-shrink: 0;
-    width: 270px;
-    margin-left: 40px;
-}
-
 .placeholder-text {
     line-height: 1.65;
     max-width: 550px;
@@ -301,14 +286,7 @@ ABOUT / EDITOR'S NOTE
     display: block;
 }
 
-/* Abu Dhabi coastline image */
-
-.abu-dhabi-photo {
-    width: 270px;
-    height: 150px;
-    margin-top: 25px;
-    margin-bottom: 5px;
-}
+/* Abu Dhabi image */
 
 .photo-placeholder:hover {
     transform: scale(1.02);
@@ -717,6 +695,8 @@ PROJECTS
     cursor: pointer;
 }
 
+/* Smooth transitions between selected and side projects */
+
 .project-card.left:hover,
 .project-card.right:hover {
     opacity: 0.85;
@@ -942,7 +922,6 @@ CONTACT / THE CLOSING NOTE
     color: var(--ink);
     text-decoration: none;
     transition: color 0.3s ease;
-    transform: translate(-25px, -px);
 }
 
 .postcard-details .contact-link:hover {
@@ -1064,39 +1043,39 @@ RESPONSIVE DESIGN
 
     /* Abu Dhabi photo on mobile */
 
-.about-intro-row {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-    gap: 15px;
-}
+    .about-intro-row {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 15px;
+    }
 
-.about-intro-row .placeholder-text {
-    width: 100%;
-    max-width: 100%;
-}
+    .about-intro-row .placeholder-text {
+        width: 100%;
+        max-width: 100%;
+    }
 
-.abu-dhabi-photo-group {
-    position: static;
-    top: auto;
-    left: auto;
-    width: 260px;
-    max-width: 100%;
-    margin: 0 auto;
-}
+    .abu-dhabi-photo-group {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 260px;
+        max-width: 100%;
+        margin: 0 auto;
+    }
 
-.abu-dhabi-photo {
-    position: static;
-    width: 100%;
-    height: 145px;
-    margin: 0;
-}
+    .abu-dhabi-photo {
+        position: static;
+        width: 100%;
+        height: 145px;
+        margin: 0;
+    }
 
-.abu-dhabi-caption {
-    position: static;
-    margin: 12px 0 0;
-}
+    .abu-dhabi-caption {
+        position: static;
+        margin: 12px 0 0;
+    }
 
     /* Mobile Communications Lab */
 
@@ -1168,10 +1147,6 @@ RESPONSIVE DESIGN
         padding: 20px 0 0;
         margin-left: 0;
         flex-basis: auto;
-    }
-
-    .about-details {
-        flex-direction: column;
     }
 
     /* Mobile project gallery */
@@ -1441,10 +1416,6 @@ body.nav-navigation .scroll-reveal {
 /* Disable project hover effects while the carousel is moving */
 .project-gallery.moving .project-card:hover .project-image img {
     filter: none;
-}
-
-.project-gallery.moving .project-card:hover .project-image p {
-    opacity: 0;
 }
 
 /* ==============================
