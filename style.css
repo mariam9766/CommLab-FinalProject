@@ -1064,28 +1064,30 @@ RESPONSIVE DESIGN
         align-items: flex-start;
     }
 
-   .abu-dhabi-photo {
-    width: 100%;
-    height: 145px;
-    margin: 0;
-}
-
-    .about-intro-row {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
+    /* Abu Dhabi photo on mobile */
 
     .abu-dhabi-photo-group {
-    width: 260px;
-    max-width: 90%;
-    margin: 0 auto;
-}
+        position: static;
+        top: auto;
+        left: auto;
+        width: 260px;
+        max-width: 90%;
+        margin: 0 auto;
+    }
 
-.abu-dhabi-photo-group {
-    top: 0;
-    left: 0;
-}
+    .abu-dhabi-photo {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: 145px;
+        margin: 0;
+    }
+
+    .abu-dhabi-caption {
+        position: static;
+        margin-top: 12px;
+    }
 
     /* Mobile Communications Lab */
 
