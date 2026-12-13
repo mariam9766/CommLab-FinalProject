@@ -1,28 +1,32 @@
 // ==============================
-// ABOUT PHOTO
+// ABOUT PHOTOS
 // ==============================
 
-const personalPhoto = document.querySelector(".photo-placeholder");
+const aboutPhotos = document.querySelectorAll(".photo-placeholder");
 
-let photoClickCount = 0;
+aboutPhotos.forEach(function (photo) {
 
-personalPhoto.addEventListener("click", function () {
+    let photoClickCount = 0;
 
-    photoClickCount++;
+    photo.addEventListener("click", function () {
 
-    if (photoClickCount === 1) {
-        personalPhoto.classList.add("enlarged");
-    }
+        photoClickCount++;
 
-    else if (photoClickCount === 2) {
-        personalPhoto.classList.remove("enlarged");
-        personalPhoto.classList.add("tilted");
-    }
+        if (photoClickCount === 1) {
+            photo.classList.add("enlarged");
+        }
 
-    else {
-        personalPhoto.classList.remove("enlarged", "tilted");
-        photoClickCount = 0;
-    }
+        else if (photoClickCount === 2) {
+            photo.classList.remove("enlarged");
+            photo.classList.add("tilted");
+        }
+
+        else {
+            photo.classList.remove("enlarged", "tilted");
+            photoClickCount = 0;
+        }
+
+    });
 
 });
 
