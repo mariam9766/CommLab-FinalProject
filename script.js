@@ -299,6 +299,7 @@ navigationLinks.forEach(function (link) {
 // ==============================
 
 const postcard = document.querySelector(".postcard");
+const contactStamp = document.querySelector(".stamp-image");
 
 postcard.addEventListener("click", function () {
     postcard.classList.toggle("postcard-enlarged");
