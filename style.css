@@ -12,7 +12,7 @@ GENERAL DESIGN SETTINGS
     --heading-font: 'Bebas Neue', sans-serif;
     --subheading-font: 'Cormorant Garamond', serif;
     --body-font: 'Playfair Display', serif;
-    --detail-font: 'Caveat', cursive;
+    --detail-font: "Imperial Script", cursive;
 }
 
 
@@ -629,8 +629,8 @@ PROJECTS
 }
 
 .project-explore {
-    font-family: var(--detail-font);
-    font-size: 22px;
+    font-family: var(--subheading-font);
+    font-size: 19px;
     color: var(--nature);
 }
 
@@ -869,8 +869,8 @@ CONTACT / THE CLOSING NOTE
 /* Stamp image */
 
 .stamp-image {
-    width: 65px;
-    height: 65px;
+    width: 80px;
+    height: 80px;
     object-fit: contain;
     display: block;
     transform: translateX(80px);
@@ -890,7 +890,7 @@ CONTACT / THE CLOSING NOTE
     color: var(--ink);
     text-decoration: none;
     transition: color 0.3s ease;
-    transform: translateX(-25px);
+   transform: translate(-25px, -20px);
 }
 
 .postcard-details .contact-link:hover {
