@@ -1057,12 +1057,12 @@ RESPONSIVE DESIGN
         height: 250px;
     }
 
-    .lab-card.show-description .lab-overlay {
-        opacity: 1;
+    .lab-card:hover .lab-overlay {
+        opacity: 0;
     }
 
-    .lab-card:not(.show-description) .lab-overlay {
-        opacity: 0;
+    .lab-card.show-description .lab-overlay {
+        opacity: 1;
     }
 
     .lab-footer {
