@@ -1364,3 +1364,41 @@ body.nav-navigation .scroll-reveal {
 .project-gallery.moving .project-card:hover .project-image p {
     opacity: 0;
 }
+
+/* ==============================
+POSTCARD TAP INTERACTION
+================================= */
+
+.postcard {
+    cursor: pointer;
+}
+
+.postcard.postcard-enlarged {
+    transform: scale(1.06);
+}
+
+.postcard.postcard-enlarged .stamp-image {
+    transform: rotate(-5deg) scale(1.15);
+}
+
+/* Mobile postcard interaction */
+
+@media (max-width: 768px) {
+
+    .postcard:hover {
+        transform: none;
+    }
+
+    .postcard:hover .stamp-image {
+        transform: none;
+    }
+
+    .postcard.postcard-enlarged {
+        transform: scale(1.04);
+    }
+
+    .postcard.postcard-enlarged .stamp-image {
+        transform: rotate(-5deg) scale(1.15);
+    }
+
+}
