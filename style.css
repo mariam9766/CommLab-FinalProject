@@ -73,8 +73,8 @@ header {
 
 .logo img {
     display: block;
-    width: 65px;
-    height: 45px;
+    width: 75px;
+    height: 55px;
     object-fit: contain;
 }
 
@@ -904,8 +904,8 @@ CONTACT / THE CLOSING NOTE
 /* Contact icons */
 
 .contact-icon {
-    width: 26px;
-    height: 26px;
+    width: 30px;
+    height: 30px;
     object-fit: contain;
     display: block;
     transform: translateX(-5px);
