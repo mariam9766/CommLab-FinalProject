@@ -1272,7 +1272,12 @@ RESPONSIVE DESIGN
     .stamp-image {
         transform: none;
         margin-left: auto;
-        margin-right: auto;
+        margin-right: 0;
+        align-self: flex-end;
+    }
+
+    .stamp-image.stamp-tilted {
+        transform: rotate(-5deg) scale(1.08);
     }
 
     .postcard-details .contact-link {
