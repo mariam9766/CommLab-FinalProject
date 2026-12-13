@@ -1081,6 +1081,12 @@ RESPONSIVE DESIGN
     max-width: 90%;
     margin: 0 auto;
 }
+
+.abu-dhabi-photo-group {
+    top: 0;
+    left: 0;
+}
+
     /* Mobile Communications Lab */
 
     .lab-heading {
