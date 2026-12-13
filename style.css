@@ -1276,7 +1276,11 @@ RESPONSIVE DESIGN
         align-self: flex-end;
     }
 
-    .stamp-image.stamp-tilted {
+    .postcard.postcard-enlarged {
+        transform: scale(1.03);
+    }
+
+    .postcard.postcard-enlarged .stamp-image {
         transform: rotate(-5deg) scale(1.08);
     }
 
@@ -1291,8 +1295,20 @@ RESPONSIVE DESIGN
         flex: 0 0 26px;
     }
 
+    .postcard:hover {
+        transform: none;
+    }
+
     .postcard:hover .stamp-image {
         transform: none;
+    }
+
+    .postcard.postcard-enlarged {
+        transform: scale(1.03);
+    }
+
+    .postcard.postcard-enlarged .stamp-image {
+        transform: rotate(-5deg) scale(1.08);
     }
 
 }
