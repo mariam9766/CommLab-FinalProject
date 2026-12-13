@@ -1099,8 +1099,9 @@ RESPONSIVE DESIGN
     }
 
     .projects-heading {
-        align-items: end;
-        gap: 10px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
     }
 
     .projects-heading h2 {
@@ -1110,6 +1111,8 @@ RESPONSIVE DESIGN
     .projects-heading .editorial-number {
         font-size: 9px;
         white-space: nowrap;
+        align-self: flex-end;
+        margin: 0 0 5px;
     }
 
     .projects-intro {
