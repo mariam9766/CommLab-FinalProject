@@ -286,8 +286,12 @@ ABOUT / EDITOR'S NOTE
     transform: scale(1.02);
 }
 
+.photo-placeholder.enlarged {
+    transform: scale(1.08);
+}
+
 .photo-placeholder.tilted {
-    transform: rotate(-4deg) scale(1.03);
+    transform: rotate(-4deg) scale(1.08);
 }
 
 .photo-caption {
@@ -890,7 +894,7 @@ CONTACT / THE CLOSING NOTE
     color: var(--ink);
     text-decoration: none;
     transition: color 0.3s ease;
-   transform: translate(-25px, -20px);
+   transform: translate(-25px, -px);
 }
 
 .postcard-details .contact-link:hover {
