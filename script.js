@@ -4,8 +4,26 @@
 
 const personalPhoto = document.querySelector(".photo-placeholder");
 
+let photoClickCount = 0;
+
 personalPhoto.addEventListener("click", function () {
-    personalPhoto.classList.toggle("tilted");
+
+    photoClickCount++;
+
+    if (photoClickCount === 1) {
+        personalPhoto.classList.add("enlarged");
+    }
+
+    else if (photoClickCount === 2) {
+        personalPhoto.classList.remove("enlarged");
+        personalPhoto.classList.add("tilted");
+    }
+
+    else {
+        personalPhoto.classList.remove("enlarged", "tilted");
+        photoClickCount = 0;
+    }
+
 });
 
 // Start at the top when the website is refreshed
