@@ -295,12 +295,11 @@ navigationLinks.forEach(function (link) {
 });
 
 // ==============================
-// CONTACT STAMP
+// CONTACT POSTCARD INTERACTION
 // ==============================
 
-const contactStamp = document.querySelector(".stamp-image");
+const postcard = document.querySelector(".postcard");
 
-contactStamp.addEventListener("click", function (event) {
-    event.stopPropagation();
-    contactStamp.classList.toggle("stamp-tilted");
+postcard.addEventListener("click", function () {
+    postcard.classList.toggle("postcard-enlarged");
 });
