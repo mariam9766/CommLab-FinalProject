@@ -215,7 +215,7 @@ ABOUT / EDITOR'S NOTE
 .about-content {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 55px;
 }
 
@@ -227,6 +227,27 @@ ABOUT / EDITOR'S NOTE
     font-family: var(--subheading-font);
     font-size: 30px;
     font-weight: 400;
+}
+
+.about-intro-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.about-intro-row .placeholder-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.abu-dhabi-photo {
+    position: relative;
+    top: -90px;
+    left: 40px;
+    flex-shrink: 0;
+    width: 240px;
+    height: 145px;
+    margin: 0;
 }
 
 .placeholder-text {
@@ -282,6 +303,15 @@ ABOUT / EDITOR'S NOTE
     display: block;
 }
 
+/* Abu Dhabi coastline image */
+
+.abu-dhabi-photo {
+    width: 270px;
+    height: 150px;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
 .photo-placeholder:hover {
     transform: scale(1.02);
 }
@@ -308,6 +338,26 @@ ABOUT / EDITOR'S NOTE
     font-family: var(--body-font);
     font-size: 9px;
     letter-spacing: 1px;
+}
+
+.abu-dhabi-photo-group {
+    position: relative;
+    top: -86px;
+    flex-shrink: 0;
+    width: 270px;
+    margin-left: 40px;
+}
+
+.abu-dhabi-photo {
+    position: static;
+    width: 270px;
+    height: 150px;
+    margin: 25px 0 5px;
+}
+
+.abu-dhabi-caption {
+    margin-top: 12px;
+    margin-bottom: 0;
 }
 
 /* Abu Dhabi location detail */
@@ -1014,6 +1064,23 @@ RESPONSIVE DESIGN
         align-items: flex-start;
     }
 
+   .abu-dhabi-photo {
+    width: 100%;
+    height: 145px;
+    margin: 0;
+}
+
+    .about-intro-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .abu-dhabi-photo-group {
+    width: 260px;
+    max-width: 90%;
+    margin: 0 auto;
+}
     /* Mobile Communications Lab */
 
     .lab-heading {
@@ -1068,7 +1135,6 @@ RESPONSIVE DESIGN
         gap: 8px;
     }
 
-    /* Mobile postcard */
     /* Mobile postcard */
 
     .postcard {
