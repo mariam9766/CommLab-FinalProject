@@ -240,14 +240,12 @@ ABOUT / EDITOR'S NOTE
     min-width: 0;
 }
 
-.abu-dhabi-photo {
+.abu-dhabi-photo-group {
     position: relative;
-    top: -90px;
-    left: 40px;
+    top: -86px;
     flex-shrink: 0;
-    width: 240px;
-    height: 145px;
-    margin: 0;
+    width: 270px;
+    margin-left: 40px;
 }
 
 .placeholder-text {
@@ -1066,28 +1064,39 @@ RESPONSIVE DESIGN
 
     /* Abu Dhabi photo on mobile */
 
-    .abu-dhabi-photo-group {
-        position: static;
-        top: auto;
-        left: auto;
-        width: 260px;
-        max-width: 90%;
-        margin: 0 auto;
-    }
+.about-intro-row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 15px;
+}
 
-    .abu-dhabi-photo {
-        position: static;
-        top: auto;
-        left: auto;
-        width: 100%;
-        height: 145px;
-        margin: 0;
-    }
+.about-intro-row .placeholder-text {
+    width: 100%;
+    max-width: 100%;
+}
 
-    .abu-dhabi-caption {
-        position: static;
-        margin-top: 12px;
-    }
+.abu-dhabi-photo-group {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.abu-dhabi-photo {
+    position: static;
+    width: 100%;
+    height: 145px;
+    margin: 0;
+}
+
+.abu-dhabi-caption {
+    position: static;
+    margin: 12px 0 0;
+}
 
     /* Mobile Communications Lab */
 
