@@ -803,10 +803,10 @@ CONTACT / THE CLOSING NOTE
 .postcard {
     position: relative;
     width: 100%;
-    max-width: 850px;
+    max-width: 950px;
     min-height: 330px;
     margin: 10px auto 0;
-    padding: 40px;
+    padding: 50px 55px;
 
     background-image: url("assets/Postcard.png");
     background-size: 100% 100%;
@@ -1014,8 +1014,6 @@ RESPONSIVE DESIGN
         align-items: flex-start;
     }
 
-
-
     /* Mobile Communications Lab */
 
     .lab-heading {
@@ -1091,6 +1089,7 @@ RESPONSIVE DESIGN
     .about-details {
         flex-direction: column;
     }
+    
 
     /* Mobile project gallery */
 
