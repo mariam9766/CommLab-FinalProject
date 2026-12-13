@@ -45,13 +45,15 @@ if (!window.location.hash) {
 const labCards = document.querySelectorAll(".lab-card");
 
 labCards.forEach(function (card) {
-
     card.addEventListener("click", function () {
 
-        card.classList.toggle("show-description");
+        if (card.classList.contains("show-description")) {
+            card.classList.remove("show-description");
+        } else {
+            card.classList.add("show-description");
+        }
 
     });
-
 });
 
 
@@ -228,7 +230,7 @@ showProject(currentProject);
 // ==============================
 
 const revealSections = document.querySelectorAll(
-     "#about, #lab, #projects, #contact"
+    "#about, #lab, #projects, #contact"
 );
 
 revealSections.forEach(function (section) {
