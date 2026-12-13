@@ -894,7 +894,7 @@ CONTACT / THE CLOSING NOTE
     color: var(--ink);
     text-decoration: none;
     transition: color 0.3s ease;
-   transform: translate(-25px, -px);
+    transform: translate(-25px, -px);
 }
 
 .postcard-details .contact-link:hover {
@@ -1059,6 +1059,10 @@ RESPONSIVE DESIGN
 
     .lab-card.show-description .lab-overlay {
         opacity: 1;
+    }
+
+    .lab-card:not(.show-description) .lab-overlay {
+        opacity: 0;
     }
 
     .lab-footer {
