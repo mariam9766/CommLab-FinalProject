@@ -1,5 +1,5 @@
 // ==============================
-// ABOUT PHOTOS
+// ABOUT PHOTOS INTERACTIONS
 // ==============================
 
 const aboutPhotos = document.querySelectorAll(".photo-placeholder");
@@ -73,7 +73,9 @@ let currentProject = 0;
 let carouselTimeout;
 
 
-// Display the selected project
+// Position the selected project in the center,
+// show neighboring projects on the sides,
+// and hide the remaining projects.
 
 function showProject(index) {
 
@@ -303,7 +305,6 @@ navigationLinks.forEach(function (link) {
 // ==============================
 
 const postcard = document.querySelector(".postcard");
-const contactStamp = document.querySelector(".stamp-image");
 
 postcard.addEventListener("click", function () {
     postcard.classList.toggle("postcard-enlarged");
