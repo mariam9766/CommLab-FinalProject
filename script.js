@@ -293,3 +293,14 @@ navigationLinks.forEach(function (link) {
     });
 
 });
+
+// ==============================
+// CONTACT STAMP
+// ==============================
+
+const contactStamp = document.querySelector(".stamp-image");
+
+contactStamp.addEventListener("click", function (event) {
+    event.stopPropagation();
+    contactStamp.classList.toggle("stamp-tilted");
+});
